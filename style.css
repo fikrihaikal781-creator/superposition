@@ -1,0 +1,30 @@
+/* Mengatur font seluruh halaman */
+body {
+    font-family: sans-serif;
+    background-color: #eeeeee;
+    padding: 20px;
+}
+
+/* Mengatur warna judul */
+h1 {
+    color: rgb(0, 21, 255);
+}
+
+/* Mengatur tampilan tabel */
+table {
+    background-color: white;
+    width: 300px;
+}
+
+/* Mengatur tombol */
+button {
+    background-color: green;
+    color: white;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+/* Mengatur gambar agar ada border */
+img {
+    border: 2px solid black;
+}
